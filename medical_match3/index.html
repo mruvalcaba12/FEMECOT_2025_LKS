@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical Match‑3</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Modal de inicio para introducir el alias del jugador -->
+    <div id="start-modal" class="modal visible">
+      <div class="modal-content">
+        <h1>Bienvenido/a al congreso</h1>
+        <p>Introduce tu nombre o alias para comenzar:</p>
+        <input
+          type="text"
+          id="player-name"
+          placeholder="Tu alias"
+          autocomplete="off"
+        />
+        <button id="start-btn">Comenzar juego</button>
+      </div>
+    </div>
+    
+    <!-- Encabezado con título y puntuación actual -->
+    <header>
+      <h2>Medical Match‑3</h2>
+      <div class="score-info">
+        Puntuación: <span id="score">0</span>
+        &nbsp;|&nbsp;
+        Tiempo restante: <span id="time">0</span>s
+      </div>
+    </header>
+    
+    <!-- Contenedor principal para el tablero de juego -->
+    <main>
+      <div id="game-board"></div>
+      
+      <!-- Panel de clasificación -->
+      <aside id="leaderboards">
+        <div class="leaderboard">
+          <h3>Ganadores de la partida</h3>
+          <ol id="session-list"></ol>
+        </div>
+        <div class="leaderboard">
+          <h3>Clasificación diaria</h3>
+          <ol id="daily-list"></ol>
+        </div>
+      </aside>
+    </main>
+    
+    <!-- Mensaje de fin de partida -->
+    <div id="game-over" class="modal">
+      <div class="modal-content">
+        <h2>¡Fin de la partida!</h2>
+        <p>Tu puntuación ha sido <span id="final-score">0</span>.</p>
+        <button id="new-game-btn">Jugar de nuevo</button>
+      </div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
